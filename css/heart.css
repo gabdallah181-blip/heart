@@ -1,0 +1,32 @@
+h1{
+    color: red;
+    text-align: center;
+    font-size: 80px;
+}
+body{
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+.heart{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.heart i{
+    animation: beat 0.9s infinite;
+    -o-animation: beat 0.9s infinite;
+    -moz-animation: beat 0.9s infinite;
+    -webkit-animation: beat 0.9s infinite;
+    font-size: 200px !important;
+    text-shadow: 
+    0 0 60px red,
+    0 0 60px red,
+    0 0 60px red;
+}
+@keyframes beat{
+    20%{
+        transform: scale(1.15);
+    }
+}
