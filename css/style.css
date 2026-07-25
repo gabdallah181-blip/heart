@@ -1,12 +1,12 @@
-h1{
-    color: red;
-    text-align: center;
-    font-size: 80px;
-}
 body{
     margin: 0;
     padding: 0;
     background-color: black;
+}
+h1{
+    color: red;
+    text-align: center;
+    font-size: 80px;
 }
 .heart{
     position: absolute;
